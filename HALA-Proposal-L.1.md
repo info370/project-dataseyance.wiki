@@ -1,5 +1,5 @@
 # Problem
-In recent years, Seattle has seen real estate prices rise constantly. This has resulted in the displacement of a lot of Seattleites from their original homes. 
+In recent years, Seattle has seen rent and housing prices rise precipitously. This financial pressure has caused many people to move from Seattle or prevented new people from moving to Seattle. There have been a few social and political campaigns designed to better understand the growth Seattle is experiencing so that we might continue to allow all sorts of people to live in and around the city. The Housing Affordability and Livability Agenda was created by a committee at the city government's behest to investigate possible solutions to the housing market price-out.
 
 
 # Proposal 
@@ -7,7 +7,7 @@ In recent years, Seattle has seen real estate prices rise constantly. This has r
 Hala is a collection of proposals to ensure affordable housing for those at risk while also improving the livability of houses across Seattle. While HALA contains 65 proposals, we will scope this study to just one. 
 
 ## HALA Proposal L.1: Prioritize Use of Public Property for Affordable Housing
-Quality infill sites for multifamily development are both limited and costly in Seattle, especially in areas
+> Quality infill sites for multifamily development are both limited and costly in Seattle, especially in areas
 that are desirable for their location efficiency and access to amenities. The City and other public entities
 own significant surplus and underutilized land that should be evaluated as resources that could be used
 for the development of affordable housing although Seattle Comprehensive Plan goals, such as open
