@@ -29,7 +29,7 @@ The city owns land that is un-utilized or under utilized. Our goal is to estimat
 
 # Progress
 We got the [list of publicly owned land](http://www.seattle.gov/Documents/Departments/FAS/RealEstateServices/Property/2017-real-property-report.pdf) owned by different government bodies in the city of Seattle. This data is difficult to parse because it's in a poorly formatted PDF. We made progress with cleaning the data set but for purposes of the pilot study we focused on only 10 randomly sampled rows.  
-For each of these 10 lots, we calculated average price/acre for neighboring lots. We then proceeded to calculate the value of these 10 lots. 
+For each of these 10 lots, we calculated average price/acre for neighboring lots. We then proceeded to calculate the value of these 10 lots. This data can be found in the CSV file. 
 
 # Next steps
 We plan to clean the complete data set, and use the Zillow Search API or Zestimate API to estimate the value of of each plot of land. This would allow us to estimate the overall value of these land lots. 
