@@ -26,7 +26,7 @@ The city owns land that is un-utilized or under utilized. Our goal is to estimat
 - Who will buy the land?
 
 # Progress
-We got the [list of publicly owned land (http://www.seattle.gov/Documents/Departments/FAS/RealEstateServices/Property/2017-real-property-report.pdf) owned by different government bodies in the city of Seattle. This data is difficult to parse because it's in a poorly formatted PDF. We made progress with cleaning the data set but for purposes of the pilot study we focused on only 10 randomly sampled rows.  
+We got the [list of publicly owned land](http://www.seattle.gov/Documents/Departments/FAS/RealEstateServices/Property/2017-real-property-report.pdf) owned by different government bodies in the city of Seattle. This data is difficult to parse because it's in a poorly formatted PDF. We made progress with cleaning the data set but for purposes of the pilot study we focused on only 10 randomly sampled rows.  
 For each of these 10 lots, we calculated average price/acre for neighboring lots. We then proceeded to calculate the value of these 10 lots. 
 
 # Next steps
