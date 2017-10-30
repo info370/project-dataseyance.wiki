@@ -9,6 +9,7 @@ Hala is a collection of proposals to ensure affordable housing for those at risk
 ## HALA Proposal L.1: Prioritize Use of Public Property for Affordable Housing
 The premise of this recommendation is summed up with the below quote.
 > The City and other public entities own significant surplus and underutilized land that should be evaluated as resources that could be used for the development of affordable housing although Seattle Comprehensive Plan goals, such as open space, should also be considered.  
+
 The complete text can be found [here](https://seattle.legistar.com/View.ashx?M=F&ID=3911592&GUID=CD12BA10-A79E-49CB-A01F-6815666ABD7E) on page 20.
 
 The recommendations are: 
