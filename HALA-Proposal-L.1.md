@@ -17,7 +17,7 @@ The recommendations are:
 * To sell lands that are not suitable for building and put the money into affordable housing development.
 * When developing public facilities like libraries, schools, and community centers- to also build some affordable housing.
 
-# Approach 
+# Uncertainties 
 The city owns land that is un-utilized or under utilized. Our goal is to estimate the potential value of the land they own. We need to figure out the following: 
 - How do we define under utilized? This is crucial to deciding whether the land should be put to better use or not?
 - How big is the surplus of land? Is this initiative worth the effort?
