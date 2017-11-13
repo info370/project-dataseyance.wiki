@@ -8,6 +8,8 @@ Akash was confused about what we were studying. While we clearly state this in t
 
 He points out that we didn't go in depth with what data we're working with. We only outlined the high level approach. We absolutely need to dive deeper into the data and see what we're working with.
 
+He asks how we're going to estimate the number of houses on a lot of land. While we discussed our approach of using the data about land owned by Seattle City bodies and Zillow data, our model should be defined in more detail. 
+
 ## Teamname V2
 ## Nathan
 ## ES3
