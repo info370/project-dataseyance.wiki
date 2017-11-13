@@ -20,7 +20,7 @@ Govind brought up yet again that the project was not well scoped. He also brough
 ### Cups and Nathan
 Nathan provided very thorough and insightful feedback (him being an Urban Planning major). Our topic is, in Nathan’s own words, “”awfully broad”. He had the same concern as many teams that we haven’t narrowed the topic down enough to make it answerable in the time we have. So his first suggestion was to answer one of our sub-questions. Some of these questions are: “How much affordable housing could Seattle build?” and “Does affordable housing affect the homelessness rate?”
 
-On a more general level (flexing his domain knowledge) Nathan clarified that the Seattle Housing Authority is a private institution that contracts (along with many other companies) to build and maintain Seattle building projects.
+On a more general level (flexing his domain knowledge) Nathan clarified that the Seattle Housing Authority is a private institution that contracts (along with many other companies) to build and maintain Seattle building projects. A solid background our topic is important to making our paper professional and trustworthy.
 
 Lastly, Nathan reiterates not only narrowing our scope but being very clear in what we mean. If we analyze how affordable housing protects low-income earners, what do we mean by “protect” and what do we mean by “low-income”. Nathan ends by saying he is amply available to brainstorm more ideas.
 
@@ -43,9 +43,11 @@ Jared Praino brings up very valid points surrounding the thought we have put int
 
 Additionally he brings up potential problems with the way we are measuring affordability, and this is something our team had discussed as we were writing our project proposal. Affordability indexes often are measured in terms of “how much does a gallon of milk cost”, or median income vs median rent price etc. But in the case of affordable housing, measures to decrease rent costs for some may not actually have any bearing on the affordability index itself.
 
-Finally he criticizes the scope of our project, which is of legitimate concern. This is something we have heard from other project groups, and we will most definitely need to address it. Going into this project proposal, our group did consider this problem, but we wished to fully flesh out the problem space and later kind of focus on a specific portion of the decision context as we collect data and move forward.
+Finally he criticizes the scope of our project, which is of legitimate concern. This is something we have heard from other project groups, and we will most definitely need to address it. Going into this project proposal, our group did consider this problem, but we wished to fully flesh out the problem space and later focus on a specific portion of the decision context as we collect data and move forward.
 
-We intend to further dig into how we model impact of 
+We intend to further dig into how we model impact of the decision that we are informing. Some things that we have broadly looked at are current indexes of affordability index and see what statistical methods that they applied to answer their questions. We believe that this will be a good first start in modeling this problem.
+
+Additionally we intend to fully define the decision context that we are informing in, this is currently the weakest part of our project proposal and needs significant work to actually understand what we are answering, for whom and all the intricate details to answer this problem. That specifically is informing for policy makers, on if affordable housing should be implemented in Seattle, and still need to decide if this is in a public funded lens or privately funded process.
 
 ## Instructor feedback
 ### Greg
@@ -63,6 +65,19 @@ Our next steps will include designing our actual artifact and working backwards 
 
 ### Benji
 
-# Revision Process (Extra credit)
-We started out by separately taking notes about the feedback we got for each peer. Then, we divided different reviewers and wrote out the feedback onto an early version of the document. We then discussed the feedback, like can we remove linkage fees from our scope? If everyone was fine with it, we said that’s what we’re going to do. We also did some research looking for more data sets etc. 
+In regard to our project description, Benji mentioned that our project didn’t reference evidence for our project’s impact and that it only implicitly argued that other definitions of affordable housing were inadequate. However, he did support our decision to make references to data that illuminated the problem. In our revision, we plan to make it much more clear what impact our project will have and why. Furthermore, we will remove ambiguity on what affordable housing means and create a definition that is more encompassing.
 
+When giving feedback on the technical aspect of the project, Benji mentioned that our document is very loosely scoped and lacks clarity on how our artifact will support decision makers. In addition, he pointed out the weakness in our lack of datasets and where they will come from. Like many other groups had mentioned, our scope swung a little wide and lacked a particular focus. We plan to remedy this by narrowing our scope - our decision context will again deal with affordable housing. However, we plan to explicitly support the decisions of policy makers on the Seattle City Council (we will find more information on which specific members to target). For now, we will be proposing an artifact that results in a decision tree that will help these member(s) make a decision in regard to selling excess land that the city owns with the caveat that it is built for affordable housing. 
+
+Benji mentioned that our logistics were fine at this early stage, despite not meeting the grading requirements. However, he mentioned that we need to have concrete milestones and deadlines, as well as specific work assigned to group members. We plan to remedy this by revisiting our logistics and explicitly defining the tasks we will be performing for each project step. Afterwards, we will set deadlines for each task and assign team members appropriately.
+
+Benji mentioned how we have little prior work in our proposal, even though we should be able to find some. However, he does say we set the context better than other groups with our sources. As we narrow down our project’s focus, we believe we will have more specific types of data and work to look for. This also means that we should be able to find better data that can support our final decision context. We plan to keep the problem context descriptions.
+
+Benji's feedback is more closely tied to specific criteria our proposal should fit - the grading. By revising the sections that Benji has indicated are lacking, we're not only positively affecting our grades, but also creating a stronger proposal that fits into the larger data science context, a field some of us might enter some day. These changes not only make our proposal stronger in the short term (thereby reducing the work we'll have to do to finish the project) but also give us insight into how we should visit other novel issues that we may encounter later on in our careers.
+
+# Revision Process (Extra credit)
+We started out by separately taking notes about the feedback we got for each peer. Then, we divided different reviewers and wrote out the feedback onto an early version of the document. We then discussed the feedback, like “can we remove linkage fees from our scope?” If everyone was fine with it, we said that’s what we’re going to do. We also did some research looking for more data sets, more knowledge about our topic, etc. 
+
+Throughout the project our team has had a fairly easy time of organizing ourselves, taking ownership for parts of the project, and coming to consensus. The revision process was no different. One unique aspect of the revision process is that there is a lot of ambiguity as to the project moving forward. There is just so many things we have researched, tried, reworked, reviewed, removed, that the right way to move forward is hard to ideate for. That is why the peer review has been so useful. By getting a bunch of new eyes on this, we have been given many ideas and new perspectives that have mixed in a bit more energy to the project.
+
+Moving forward, it will be useful to keep engaging with other people although this can be, at times, demoralizing. This is because we put a lot of effort into an idea only to have it critiqued harshly without a sure way to move forward from that point. By engaging with the teachers as well as other students, we can shake our fixed way of thinking with really encouraging results.
