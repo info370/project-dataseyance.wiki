@@ -2,7 +2,7 @@
 Reading the proposal after a few days made us realize that even within the team, we had different ideas of the direction the project was headed in. From exploring different parts of HALA to differences in modeling. We realize we need to discuss specifics in more detail and narrow down scope of the study.  
 
 # Peer feedback
-One opinion that came up over and over was that we need to narrow down scope and better define how we're going to execute the study. We plan to drop the linkage fee aspect of the study and focus on just how much more housing can be produced. We also plan to dive deeper into how we're going to quantify at-risk population.
+One opinion that came up over and over was that we need to narrow down scope and better define how we're going to execute the study. We plan to drop the linkage fee aspect of the study and focus on just how much more housing can be produced. We also plan to dive deeper into how we're going to quantify the at-risk population.
 ## JAAKT
 Akash was confused about what we were studying. While we clearly state this in the beginning, we branch out into a lot of different things that can affect this. We need cut out some things that barely affect the decision but pollute the decision making. We should also be more clear about what aspect of HALA we are addressing. He also recommends that we look into what factors affect housing markets, but we feel this is a stretch goal as this is an incredibly complex phenomenon. 
 
@@ -11,15 +11,30 @@ He points out that we didn't go in depth with what data we're working with. We o
 He asks how we're going to estimate the number of houses on a lot of land. While we discussed our approach of using the data about land owned by Seattle City bodies and Zillow data, our model should be defined in more detail. 
 
 ## Teamname V2
-Govind brought up yet again that the project was not well scoped. 
+Govind brought up yet again that the project was not well scoped. He also brought up that we didn’t discuss how we’re going to estimate how many people were at risk. While we covered definitions of who somebody at risk is (in relation to CPI and median income in the city) we could’ve talked about relevant census data: https://www.census.gov/data/tables/2017/demo/income-poverty/p60-259.html further. 
 
 ## Nathan
+Nathan provided very thorough and insightful feedback (him being an Urban Planning major). Our topic is, in Nathan’s own words, “”awfully broad”. He had the same concern as many teams that we haven’t narrowed the topic down enough to make it answerable in the time we have. So his first suggestion was to answer one of our sub-questions. Some of these questions are: “How much affordable housing could Seattle build?” and “Does affordable housing affect the homelessness rate?”
+
+On a more general level (flexing his domain knowledge) Nathan clarified that the Seattle Housing Authority is a private institution that contracts (along with many other companies) to build and maintain Seattle building projects.
+
+Lastly, Nathan reiterates not only narrowing our scope but being very clear in what we mean. If we analyze how affordable housing protects low-income earners, what do we mean by “protect” and what do we mean by “low-income”. Nathan ends by saying he is amply available to brainstorm more ideas.
+
+Moving forward to implement Nathan’s feedback we need to 1. Scope our project down (to a sub-question or smaller). 2. We need to clearly define this new decision being made. And 3. Find the data that we can use to answer this question. Nathan provided a bunch of resources for learning about city-planning topics. It is likely we will talk to Nathan more after having gone through this process and get more feedback.
+
 ## ES3
+This feedback was primarily a review of our pilot study and much of it can’t be really applied to our proposal. They do bring up a good point about defining our stakeholders better though, and while it was in the context of the pilot study topic we weren’t choosing, it is a valid point. We did name a few specific stakeholders, but I think we still have some work to put towards the decision context and the stakeholders we are informing for.
+
 ## Team Awesome
+Lee Polla 
 ## Fragile Families
 
 # Instructor feedback
+Greg liked the phrasing “Our goal is to understand the problem of housing affordability so that we can predict what effect HALA recommendations about affordable housing would have. We ultimately aim to answer how many people will be housed or will be prevented from losing housing.” This made it clear that this is the decision we should be pursuing and helped narrow scope.
+
 Greg brought up a really good point where we said that we would adopt visual storytelling through data. We aren't the ones making the decision, we are only enabling the decision makers to do that. This requires a change in attitude and how we present the data. Instead of justifying a decision and convincing a decision maker, we have to present any and all relevant information to a decision maker. 
 
 # Revision Process
 We started out by separately taking notes about the feedback we got for each peer. 
+
+
