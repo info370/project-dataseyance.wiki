@@ -1,7 +1,7 @@
 # Re-reading the proposal
 Reading the proposal after a few days made us realize that even within the team, we had different ideas of the direction the project was headed in. From exploring different parts of HALA to differences in modeling. We realize we need to discuss specifics in more detail and narrow down scope of the study.  
 
-# Feedback Evaluation
+# Feedback Evaluation and Integration
 One opinion that came up over and over was that we need to narrow down scope and better define how we're going to execute the study. We plan to drop the linkage fee aspect of the study and focus on just how much more housing can be produced. We also plan to dive deeper into how we're going to quantify the at-risk population.
 
 In the following sections, we summarize all the feedback we got and discuss how we plan to accommodate it (step 1 and step 2 are done together).
@@ -17,7 +17,7 @@ He asks how we're going to estimate the number of houses on a lot of land. While
 ### Teamname V2
 Govind brought up yet again that the project was not well scoped. He also brought up that we didn’t discuss how we’re going to estimate how many people were at risk. While we covered definitions of who somebody at risk is (in relation to CPI and median income in the city) we could’ve talked about relevant census data: https://www.census.gov/data/tables/2017/demo/income-poverty/p60-259.html further. 
 
-### Nathan
+### Cups and Nathan
 Nathan provided very thorough and insightful feedback (him being an Urban Planning major). Our topic is, in Nathan’s own words, “”awfully broad”. He had the same concern as many teams that we haven’t narrowed the topic down enough to make it answerable in the time we have. So his first suggestion was to answer one of our sub-questions. Some of these questions are: “How much affordable housing could Seattle build?” and “Does affordable housing affect the homelessness rate?”
 
 On a more general level (flexing his domain knowledge) Nathan clarified that the Seattle Housing Authority is a private institution that contracts (along with many other companies) to build and maintain Seattle building projects.
@@ -27,12 +27,16 @@ Lastly, Nathan reiterates not only narrowing our scope but being very clear in w
 Moving forward to implement Nathan’s feedback we need to 1. Scope our project down (to a sub-question or smaller). 2. We need to clearly define this new decision being made. And 3. Find the data that we can use to answer this question. Nathan provided a bunch of resources for learning about city-planning topics. It is likely we will talk to Nathan more after having gone through this process and get more feedback.
 
 ### ES3
-This feedback was primarily a review of our pilot study and much of it can’t be really applied to our proposal. They do bring up a good point about defining our stakeholders better though, and while it was in the context of the pilot study topic we weren’t choosing, it is a valid point. We did name a few specific stakeholders, but I think we still have some work to put towards the decision context and the stakeholders we are informing for.
+This feedback was primarily a review of our pilot study and much of it can’t be really applied to our proposal. They do bring up a good point about defining our stakeholders better though, and while it was in the context of the pilot study topic we weren’t choosing, it is a valid point. 
+
+We did name a few specific stakeholders, but I think we still have some work to put towards the decision context and the stakeholders we are informing for. We will be integrating this feedback by considering the main groups that we will be informing for and generalizing the definition of these stakeholders in as specific but non-overlapping definitions as possible.
 
 ### Team Awesome
 Lee Polla provided us with some feedback from his experience canvassing for Nikita Oliver and Jon Grant this summer. They were running with the Affordable Seattle campaign which demands for City Hall to take action to address the housing crisis in Seattle including massively expanding affordable housing, rent control in Seattle and holding landlords accountable for raising rent prices.
 
 He recommended us to think of focusing on economic evictions and price gouging that occurs because of naturally rising rent prices. One thought was to analyze a potential increased congestion in Seattle due to entry level workers having to live farther and farther away from Seattle to maintain their jobs. This provides us with feedback on how to consider more nuanced impact in our decision context.
+
+This will be integrated into our proposal by more clearly defining that we are informing decisions from the perspective of policy makers more so than voters. The application of our project has the potential for the general populous, but we won’t attempt to make this a broadly utilized information tool.
 
 ### Fragile Families
 Jared Praino brings up very valid points surrounding the thought we have put into data collection, or lack thereof. He doesn’t specifically call out the data on which we are relying but it is true that taking data from other cities and applying them to Seattle, may be difficult to manage.
@@ -40,6 +44,8 @@ Jared Praino brings up very valid points surrounding the thought we have put int
 Additionally he brings up potential problems with the way we are measuring affordability, and this is something our team had discussed as we were writing our project proposal. Affordability indexes often are measured in terms of “how much does a gallon of milk cost”, or median income vs median rent price etc. But in the case of affordable housing, measures to decrease rent costs for some may not actually have any bearing on the affordability index itself.
 
 Finally he criticizes the scope of our project, which is of legitimate concern. This is something we have heard from other project groups, and we will most definitely need to address it. Going into this project proposal, our group did consider this problem, but we wished to fully flesh out the problem space and later kind of focus on a specific portion of the decision context as we collect data and move forward.
+
+We intend to further dig into how we model impact of 
 
 ## Instructor feedback
 ### Greg
@@ -52,9 +58,11 @@ Greg said that we might additional data sources to study the effect on homelessn
 Greg brought up a really good point where we said that we would adopt visual storytelling through data. We aren't the ones making the decision, we are only enabling the decision makers to do that. This requires a change in attitude and how we present the data. Instead of justifying a decision and convincing a decision maker, we have to present any and all relevant information to a decision maker. 
 
 In hindsight, the approach where we study the effect of HALA and extrapolate to Seattle sounds like a bad idea. There is immense variation in affordable housing programs and the presence of a affordable housing plans cannot be seen as a binary variable. Also, collecting the data about how well affordable housing programs work is infeasible. We might drop this approach entirely and focus on how many people we can prevent from losing housing. 
+
+Our next steps will include designing our actual artifact and working backwards to see what we need to do. We will also make a detailed schedule for our project as Greg recommends. 
+
 ### Benji
 
-
 # Revision Process (Extra credit)
-We started out by separately taking notes about the feedback we got for each peer. 
+We started out by separately taking notes about the feedback we got for each peer. Then, we divided different reviewers and wrote out the feedback onto an early version of the document. We then discussed the feedback, like can we remove linkage fees from our scope? If everyone was fine with it, we said that’s what we’re going to do. We also did some research looking for more data sets etc. 
 
