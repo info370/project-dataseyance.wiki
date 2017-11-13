@@ -11,6 +11,8 @@ He points out that we didn't go in depth with what data we're working with. We o
 He asks how we're going to estimate the number of houses on a lot of land. While we discussed our approach of using the data about land owned by Seattle City bodies and Zillow data, our model should be defined in more detail. 
 
 ## Teamname V2
+Govind brought up yet again that the project was not well scoped. 
+
 ## Nathan
 ## ES3
 ## Team Awesome
