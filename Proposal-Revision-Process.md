@@ -48,10 +48,9 @@ Greg said that we might additional data sources to study the effect on homelessn
 
 Greg brought up a really good point where we said that we would adopt visual storytelling through data. We aren't the ones making the decision, we are only enabling the decision makers to do that. This requires a change in attitude and how we present the data. Instead of justifying a decision and convincing a decision maker, we have to present any and all relevant information to a decision maker. 
 
-
+In hindsight, the approach where we study the effect of HALA and extrapolate to Seattle sounds like a bad idea. There is immense variation in affordable housing programs and the presence of a affordable housing plans cannot be seen as a binary variable. Also, collecting the data about how well affordable housing programs work is infeasible. We might drop this approach entirely and focus on how many people we can prevent from losing housing. 
 ### Benji
 
 # Feedback Integration
 We started out by separately taking notes about the feedback we got for each peer. 
-
 
