@@ -3,7 +3,11 @@ Reading the proposal after a few days made us realize that even within the team,
 
 # Peer feedback
 ## JAAKT
-
+## Teamname V2
+## Nathan
+## ES3
+## Team Awesome
+## Fragile Families
 
 # Instructor feedback
 
