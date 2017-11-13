@@ -2,6 +2,7 @@
 Reading the proposal after a few days made us realize that even within the team, we had different ideas of the direction the project was headed in. From exploring different parts of HALA to differences in modeling. We realize we need to discuss specifics in more detail and narrow down scope of the study.  
 
 # Peer feedback
+One opinion that came up over and over was that we need to narrow down scope and better define how we're going to execute the study. We plan to drop the linkage fee aspect of the study and focus on just how much more housing can be produced. We also plan to dive deeper into how we're going to quantify at-risk population.
 ## JAAKT
 Akash was confused about what we were studying. While we clearly state this in the beginning, we branch out into a lot of different things that can affect this. We need cut out some things that barely affect the decision but pollute the decision making. We should also be more clear about what aspect of HALA we are addressing. He also recommends that we look into what factors affect housing markets, but we feel this is a stretch goal as this is an incredibly complex phenomenon. 
 
