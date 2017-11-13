@@ -3,6 +3,9 @@ Reading the proposal after a few days made us realize that even within the team,
 
 # Feedback Evaluation
 One opinion that came up over and over was that we need to narrow down scope and better define how we're going to execute the study. We plan to drop the linkage fee aspect of the study and focus on just how much more housing can be produced. We also plan to dive deeper into how we're going to quantify the at-risk population.
+
+In the following sections, we summarize all the feedback we got and discuss how we plan to accommodate it (step 1 and step 2 are done together).
+
 ## Peer Feedback
 ### JAAKT
 Akash was confused about what we were studying. While we clearly state this in the beginning, we branch out into a lot of different things that can affect this. We need cut out some things that barely affect the decision but pollute the decision making. We should also be more clear about what aspect of HALA we are addressing. He also recommends that we look into what factors affect housing markets, but we feel this is a stretch goal as this is an incredibly complex phenomenon. 
@@ -51,6 +54,7 @@ Greg brought up a really good point where we said that we would adopt visual sto
 In hindsight, the approach where we study the effect of HALA and extrapolate to Seattle sounds like a bad idea. There is immense variation in affordable housing programs and the presence of a affordable housing plans cannot be seen as a binary variable. Also, collecting the data about how well affordable housing programs work is infeasible. We might drop this approach entirely and focus on how many people we can prevent from losing housing. 
 ### Benji
 
-# Feedback Integration
+
+# Revision Process (Extra credit)
 We started out by separately taking notes about the feedback we got for each peer. 
 
